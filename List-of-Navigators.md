@@ -496,7 +496,7 @@ Navigates to the empty space between the index and the prior index. Selects navi
 
 Transforms to non-NONE insert at the index position.
 
-```
+```clojure
 => (setval (before-index 0) :a [1 2 3])
 [:a 1 2 3]
 => (setval (before-index 1) NONE [1 2 3])
