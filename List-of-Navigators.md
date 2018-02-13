@@ -670,10 +670,6 @@ Navigates to a view of the current sequence that only contains elements that
 match the given path. An element matches the selector path if calling select
 on that element with the path yields anything other than an empty sequence. Returns a vector when used in a select.
 
-The input path may be parameterized, in which case the result of filterer
-will be parameterized in the order of which the parameterized selectors
-were declared. Note that filterer is a function which returns a navigator. It is the arguments to filterer that can be late-bound parameterized, not filterer.
-
 See also [subselect](#subselect).
 
 ```clojure
@@ -897,8 +893,7 @@ it to get the final value at this point.
 
 `(pred apred)`
 
-Keeps the element only if it matches the supplied predicate. This is the
-late-bound parameterized version of using a function directly in a path.
+Keeps the element only if it matches the supplied predicate. This is the parameterized version of using a function directly in a path.
 
 See also [must](#must).
 
