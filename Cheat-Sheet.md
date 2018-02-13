@@ -28,7 +28,7 @@ There are two types of operations: queries and transforms.
 
 #### Maps
 
-[`MAP-KEYS`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-keys), [`MAP-VALS`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-vals), [`compact`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#compact), [`keypath`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#keypath), [`map-key`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-key), [`submap`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#submap), [`must`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#must)
+[`ALL`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#all), [`MAP-KEYS`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-keys), [`MAP-VALS`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-vals), [`compact`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#compact), [`keypath`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#keypath), [`map-key`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#map-key), [`submap`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#submap), [`must`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#must)
 
 #### Sequences
 
@@ -38,7 +38,7 @@ There are two types of operations: queries and transforms.
 
 #### Sets
 
-[`NONE-ELEM`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#none-elem), [`compact`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#compact), [`set-elem`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#set-elem), [`subset`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#subset)
+[`ALL`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#all), [`NONE-ELEM`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#none-elem), [`compact`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#compact), [`set-elem`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#set-elem), [`subset`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#subset)
 
 #### Keywords/Symbols
 
