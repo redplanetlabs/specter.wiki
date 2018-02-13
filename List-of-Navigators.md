@@ -36,6 +36,7 @@ It is a convention in Specter that unparameterized navigators are capitalized, w
     - [collect](#collect)
     - [collect-one](#collect-one)
     - [comp-paths](#comp-paths)
+    - [compact](#compact)
     - [compiled-select](#compiled-)
     - [compiled-select-any](#compiled-)
     - [compiled-select-first](#compiled-)
@@ -580,6 +581,21 @@ Returns a compiled version of the given path for use with compiled-{select/trans
 => (let [my-path (comp-paths :a :b :c)]
      (compiled-select-one my-path {:a {:b {:c 0}}}))
 0
+```
+
+## compact
+
+`(compact & path)`
+
+During transformation, set empty collections after specified navigations to `NONE` to trigger removal. A no-op during selection operations.
+
+```clojure
+=> (setval [:a (compact :b :c)] NONE {:a {:b {:c 1}}})
+{}
+=> (setval [:a :b (compact :c)] NONE {:a {:b {:c 1}}})
+{:a {})
+=> (setval [1 (compact 0)] NONE [1 [2] 3])
+[1 3]
 ```
 
 ## compiled-*
