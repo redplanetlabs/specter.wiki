@@ -887,8 +887,8 @@ it to get the final value at this point.
 => (select [ALL (parser parse unparse) #(= "gmail.com" (second %))]
            ["test@example.com" "test@gmail.com"])
 [["test" "gmail.com"]]
-=> (transform [ALL (parser parse unparse) #(= "gmail.com" (second %))]
-              (fn [[name domain]] [(str name "+spam") domain])
+=> (setval [ALL (parser parse unparse) (selected? LAST (pred= "gmail.com")) FIRST END]
+              "+spam"
               ["test@example.com" "test@gmail.com"])
 ["test@example.com" "test+spam@gmail.com"]
 ```
