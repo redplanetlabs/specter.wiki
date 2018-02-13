@@ -687,7 +687,7 @@ See also [subselect](#subselect).
 
 Like [cond-path](#cond-path), but with if semantics. If no else path is supplied and cond-path is not satisfied, stops navigation.
 
-See also [if-path](#if-path)
+See also [cond-path](#cond-path)
 
 ```clojure
 => (select (if-path (must :d) :a) {:a 0, :d 1})
