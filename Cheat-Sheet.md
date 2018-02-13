@@ -80,7 +80,7 @@ There are two types of operations: queries and transforms.
 
 #### Multi-transform
 
-[`terminal`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#terminal), [`terminal-val`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#terminal-val), `vterminal`
+[`terminal`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#terminal), [`terminal-val`](https://github.com/nathanmarz/specter/wiki/List-of-Navigators#terminal-val), [`vterminal`](http://nathanmarz.github.io/specter/com.rpl.specter.html#var-vterminal)
 
 ## Custom navigators
 
