@@ -16,7 +16,7 @@ Refer to the specific API documentation to check usage.
 
 ## Operations
 
-There are 2 types of operations: queries and transforms.
+There are two types of operations: queries and transforms.
 
 #### Query
 
@@ -26,11 +26,7 @@ There are 2 types of operations: queries and transforms.
 
 [`transform`](https://github.com/nathanmarz/specter/wiki/List-of-Macros#transform), [`multi-transform`](https://github.com/nathanmarz/specter/wiki/List-of-Macros#multi-transform), [`replace-in`](https://github.com/nathanmarz/specter/wiki/List-of-Macros#replace-in), [`setval`](https://github.com/nathanmarz/specter/wiki/List-of-Macros#setval), `vtransform`
 
-## Paths
-
-A path (often named `apath`) is a navigator or a vector of navigators.
-
-Navigator sometimes operates on specific data structures.
+## Navigators
 
 #### Maps
 
