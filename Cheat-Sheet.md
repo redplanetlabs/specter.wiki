@@ -1,5 +1,3 @@
-# Cheat Sheet
-
 Most of Specter's API consists of an operation, a path and the data to operate on.
 
 Generally usage is like this:
