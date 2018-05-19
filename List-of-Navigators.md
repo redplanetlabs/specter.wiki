@@ -1207,7 +1207,6 @@ See also [filterer](#filterer).
      [1 [[[2]] 3] 5 [6 [7 8]] 10])
 [1 [[[10]] 3] 5 [8 [7 6]] 2]
 
-```
 => (select-any (subselect ALL :a even?)
      [{:a 1} {:a 2} {:a 4}])
 2 4]
@@ -1216,7 +1215,6 @@ See also [filterer](#filterer).
      reverse
      [{:a 1} {:a 2} {:a 4}])
 [{:a 1} {:a 4} {:a 2}]
-```
 ```
 
 ## subset
