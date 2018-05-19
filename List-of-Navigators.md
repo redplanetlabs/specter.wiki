@@ -1209,7 +1209,7 @@ See also [filterer](#filterer).
 
 => (select-any (subselect ALL :a even?)
      [{:a 1} {:a 2} {:a 4}])
-2 4]
+[2 4]
 
 => (transform (subselect ALL :a even?)
      reverse
