@@ -612,10 +612,6 @@ If so, it navigates to the corresponding path.
 Otherwise, it tries the next cond-path. If nothing matches, then the structure
 is not selected.
 
-The input paths may be parameterized, in which case the result of cond-path
-will be parameterized in the order of which the parameterized navigators
-were declared.
-
 See also [if-path](#if-path)
 
 ```clojure
@@ -989,10 +985,6 @@ See also [VAL](#val), [collect](#collect), and [collect-one](#collect-one)
 
 Stops navigation if the path navigator finds a result. Otherwise continues with the current structure.
 
-The input path may be parameterized, in which case the result of selected?
-will be parameterized in the order of which the parameterized navigators
-were declared.
-
 See also [selected?](#selected?).
 
 ```clojure
@@ -1070,10 +1062,6 @@ Specter also implicitly converts regexes in paths to call regex-nav:
 `(selected? & path)`
 
 Stops navigation if the path navigator fails to find a result. Otherwise continues with the current structure.
-
-The input path may be parameterized, in which case the result of selected?
-will be parameterized in the order of which the parameterized navigators
-were declared.
 
 See also [not-selected?](#not-selected?).
 
@@ -1278,10 +1266,6 @@ See also [terminal](#terminal) and [multi-transform](List-of-Macros#multi-transf
 
 Navigates to a view of the current value by transforming it with the
 specified path and update-fn.
-
-The input path may be parameterized, in which case the result of transformed
-will be parameterized in the order of which the parameterized navigators
-were declared.
 
 See also [view](#view)
 
