@@ -166,8 +166,7 @@ false
 
 `(select-first apath structure)`
 
-Returns first element found. Not any more efficient than `select`, just a convenience.
-This macro will do inline compilation and caching of the path.
+Returns first element found or nil if the path does not navigate to anything. This macro will do inline compilation and caching of the path.
 
 ```clojure
 => (select-first ALL (range 10))
@@ -181,7 +180,7 @@ This macro will do inline compilation and caching of the path.
 
 `(select-one apath structure)`
 
-Like `select`, but returns either one element or nil. Throws exception if multiple elements found.
+Like `select-first`, but throws exception if multiple elements found.
 This macro will do inline compilation and caching of the path.
 
 ```clojure
@@ -198,7 +197,7 @@ IllegalArgumentException More than one element found for params
 
 `(select-one! apath structure)`
 
-Returns exactly one element, throws exception if zero or multiple elements found.
+Returns exactly one element, throwing exception if zero or multiple elements found.
 This macro will do inline compilation and caching of the path.
 
 ```clojure
