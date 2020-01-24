@@ -316,9 +316,8 @@ Here are some more examples of using traverse-all:
 
 `(declarepath name)`
 
-`(declarepath name params)`
 
-Declares a new symbol available to be defined as a path. If the path will require parameters, these must be specified here. The path itself must be defined using [providepath](#providepath). `declarepath` and `providepath` are great for defining recursive navigators, as seen in the second example below.
+Declares a new symbol available to be defined as a path. The path itself must be defined using [providepath](#providepath). `declarepath` and `providepath` are great for defining recursive navigators, as seen in the second example below.
 
 ```clojure
 => (declarepath SECOND)
